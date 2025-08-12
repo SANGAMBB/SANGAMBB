@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 i am undergraduate student at cct dharan.
 
 <!--
 **SANGAMBB/SANGAMBB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
